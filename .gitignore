@@ -1,0 +1,15 @@
+# 認証情報・個人情報(絶対にコミットしない)
+run.sh
+*.env
+.env
+
+# 実行結果(個人情報が写る)
+*.png
+*.log
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
